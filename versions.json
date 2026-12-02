@@ -1,10 +1,10 @@
 {
   "versions": [
     {
-      "version": "v0.1.39-diag",
+      "version": "v0.1.40-diag",
       "ota": {
         "path": "guition-esp32-p4-jc8012p4a1.ota.bin",
-        "md5": "e4af044f78fd2fe3a79d4ac32a0ae125",
+        "md5": "caab9dc7d402528cdd8daf82b1196ed0",
         "release_url": "https://github.com/prucho2/Prugo-Screen-Firmware"
       }
     }
