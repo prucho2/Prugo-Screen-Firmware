@@ -1,11 +1,12 @@
 {
-  "version": "0.65",
-  "file": "Prugo-Tablet-Lite-0.65-signed.apk",
-  "sha256": "3cc51f2e2b02abd2a7695c5c1c1d33d1ad98d79dc43d0924f692deca2368d771",
-  "version_code": 66,
+  "version": "0.66",
+  "file": "Prugo-Tablet-Lite-0.66-signed.apk",
+  "sha256": "f1e050f859ad913c0968fc042557fc8d3328c840b6e1e7c554b8f77ffb6e2dd5",
+  "version_code": 67,
   "restore": {
-    "0.60": "6666d15432df04a03a082b2e3da3c340f539c3baea3cbd65336280253585ba2b",
-    "0.61": "83ed6a0be2e0e126ca58b48faff8739268aa9922ce249c6a86132602e2640bb9",
-    "0.64": "270c561c027f970232f75f8c46a4631aca28f7b5fd53c87ce2ce31c7c8c20fa7"
+    "0.60": "20f406889013f06071cd827d87555b75be3fb8f953c0bcaa733a4997ec3e4dd8",
+    "0.61": "1771aeb25a14bcf3b01268124dfe26ca3cdd755ab02a98610ae527a9089febaa",
+    "0.64": "65e9301131e92d0ae44c62a539624e8279465c1cee49224503b44ad0f8d08a35",
+    "0.65": "1c184ec23e454c12774e66aa0b2755c2e4c5e3b8a58e32dd30913337b0a4c91f"
   }
 }
